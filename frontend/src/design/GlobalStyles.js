@@ -1,11 +1,10 @@
 import { createGlobalStyle } from "styled-components";
 import { COLORS } from "./Colors";
 
-
 const GlobalStyles = createGlobalStyle`
 
   /* =========================
-     Basic reset
+     BASIC RESET
   ========================= */
 
   *,
@@ -18,56 +17,109 @@ const GlobalStyles = createGlobalStyle`
   body,
   #root {
     margin: 0;
-    min-height: 100%;
+    padding: 0;
+    min-height: 100vh;
   }
 
+
+  /* =========================
+     GLOBAL TYPOGRAPHY & COLOURS
+  ========================= */
+
   body {
-    margin: 0;
-
-    /* Global font for the application */
     font-family: 'Inter', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
 
-    /* Default page colours */
-    background-color: ${COLORS.bg};
+    background-color: ${COLORS.bgMain};
     color: ${COLORS.textPrimary};
   }
 
 
   /* =========================
-     Common elements
+     HEADINGS & PARAGRAPHS
   ========================= */
 
-  /* Remove default browser margins */
   h1,
   h2,
   h3,
+  h4,
+  h5,
+  h6,
   p {
     margin: 0;
   }
 
-  /* Links inherit their colour unless
-     a component gives them another colour */
+
+  /* =========================
+     LISTS
+  ========================= */
+
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+
+  /* =========================
+     LINKS
+  ========================= */
+
   a {
     color: inherit;
     text-decoration: none;
   }
 
-  /* Buttons and inputs should use the
-   same font as the rest of the application */
+
+  /* =========================
+     FORM ELEMENTS
+  ========================= */
+
   button,
   input,
   textarea,
   select {
     font: inherit;
+    color: inherit;
   }
 
-  /* Images shouldn't overflow their container */
-  img {
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+
+  /* =========================
+     MEDIA ELEMENTS
+  ========================= */
+
+  img,
+  video,
+  svg {
     display: block;
     max-width: 100%;
   }
 
-`;
+  img,
+  video {
+    height: auto;
+  }
 
+
+  /* =========================
+     ACCESSIBILITY
+  ========================= */
+
+  :focus-visible {
+    outline: 2px solid ${COLORS.elementPrimary};
+    outline-offset: 3px;
+  }
+
+`;
 
 export default GlobalStyles;
