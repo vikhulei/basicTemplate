@@ -1,5 +1,5 @@
 import { createGlobalStyle } from "styled-components";
-import { COLORS } from "../tokens/Colors";
+import { COLORS } from "./Colors";
 
 
 const GlobalStyles = createGlobalStyle`

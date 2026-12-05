@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { COLORS } from "../tokens/Colors";
+import { COLORS } from "./Colors";
 
 
 // Small uppercase labels

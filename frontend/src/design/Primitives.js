@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { SIZES } from "../tokens/Sizes";
+import { SIZES } from "./Sizes";
 
 export const Section = styled.div`
     width: 100%;
