@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { SIZES } from "./Sizes";
+import { SIZES } from "./Breakpoints";
 
 export const Section = styled.div`
     width: 100%;
