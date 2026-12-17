@@ -14,31 +14,23 @@
 - [ ] Create new GitHub repository
 - [ ] Push project to new repository
 - [ ] Install and confirm dependencies
-- [ ] Confirm application runs locally
 
 ##### 03. Sitemap & Architecture
 
 - [ ] Create sitemap
-- [ ] Define page hierarchy
-- [ ] Define navigation structure
-- [ ] Plan application folder structure
-- [ ] Create visual design references
+- [ ] Plan folder structure
 
 ##### 04. Design
 
 - [ ] Update Colors.js
 - [ ] Confirm Breakpoints.js
-- [ ] Install font using npm
-- [ ] Import font in main.jsx
+- [ ] Install font using npm amd import in main.js
 - [ ] Update GlobalStyles.js
 - [ ] Update TextStyles.js
-- [ ] Confirm GlobalStyles is applied
 
 ##### 05. Page Scaffolding
 
 - [ ] Create all placeholder pages
-- [ ] Create page folders and files
-- [ ] Set up basic page layouts
 
 ##### 06. Navigation & Routing
 
@@ -51,23 +43,25 @@
 
 ##### 07. Content & Structure
 
-- [ ] Divide pages into sections
-- [ ] Add section comments
-- [ ] Add plain text content
-- [ ] Add semantic HTML markup
-- [ ] Add images and icons
-- [ ] Prepare static mock data
+1) Divide pages into sections
+2) Add plain text content
+3) Add images and icons
+- [ ] Home page
+- [ ] About page
+- [ ] Courses page
+- [ ] Contact page
 
 ##### 08. Page Styling & Reusables
 
-- [ ] Style pages section by section
-- [ ] Apply colours and typography
-- [ ] Create reusable layout components
-- [ ] Create reusable buttons
-- [ ] Create reusable form elements
-- [ ] Create reusable cards and panels
-- [ ] Implement responsive layouts
-- [ ] Confirm design consistency
+1. Style page section by section
+2. Create and reuse shared components as needed
+3. Implement responsive layouts
+4. Confirm design consistency
+
+- [ ] Home page
+- [ ] About page
+- [ ] Courses page
+- [ ] Contact page
 
 ##### 09. Frontend Functionality
 
