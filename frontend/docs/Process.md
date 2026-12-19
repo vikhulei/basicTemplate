@@ -65,12 +65,20 @@
 
 ##### 09. Frontend Functionality
 
-- [ ] Implement interactive elements
-- [ ] Implement forms and validation
-- [ ] Implement search and filtering
-- [ ] Implement dialogs and notifications
-- [ ] Implement functionality using mock data
-- [ ] Implement loading, empty and error states
+Implement and test all frontend functionality (buttons, dropdowns, accordions, tabs, toggles, dialogs, forms, validation, search, filtering, pagination, notifications, etc.), using mock data where required
+
+For each feature:
+1. Define expected behaviour
+2. Define required data and state
+3. Implement JavaScript logic
+4. Connect UI elements to logic
+5. Implement feedback and states
+6. Test functionality
+
+- [ ] Home page
+- [ ] About page
+- [ ] Courses page
+- [ ] Contact page
 
 ##### 10. Frontend Deployment & Testing
 
@@ -84,12 +92,13 @@
 
 ##### 11. Database
 
-- [ ] Define database schema
-- [ ] Define tables and relationships
+- [ ] Design database schema (tables, columns,
+      data types, relationships, constraints and indexes)
 - [ ] Create database
-- [ ] Configure constraints and indexes
-- [ ] Populate database with test data
-- [ ] Configure database migrations
+- [ ] Configure database migration tools
+- [ ] Create and apply initial database migration
+- [ ] Populate database with test data (seeding)
+- [ ] Test database structure and operations
 
 ##### 12. Backend
 
